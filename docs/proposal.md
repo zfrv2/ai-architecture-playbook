@@ -2,7 +2,7 @@
 
 ## A client proposal, from the problem to the price
 
-An example of how I would answer a client. The client is fictional: an oil and gas company with 1,000 wells. The findings come from the well-watch project and the prices from AWS.
+An example of how I would answer a client. The client is fictional: an oil and gas company with 1,000 wells. The findings come from case 4 and the prices from AWS.
 
 ### The problem in the client's words
 

@@ -1,8 +1,8 @@
 # How much freedom should an automation have?
 
-The next three cases automate office work. People often begin with an agent. I begin with the lowest step that solves the problem, because each step up is harder to test, slower and more expensive.
+Cases 3, 6 and 7 automate office work. People often begin with an agent. I begin with the lowest step that solves the problem, because each step up is harder to test, slower and more expensive.
 
-| Step | Use it when | Example in this book |
+| Step | Use it when | Example in these systems |
 | --- | --- | --- |
 | **1. Rule** | The answer follows from clear facts | Is the bank account the same as in our records? (case 7) |
 | **2. Small trained model** | There are thousands of labelled examples | Which team gets this message? (case 6) |
